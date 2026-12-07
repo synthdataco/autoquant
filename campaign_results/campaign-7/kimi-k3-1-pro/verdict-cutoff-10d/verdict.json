@@ -1,0 +1,806 @@
+{
+  "score": 0.1,
+  "mean_competition_rank": 208.3,
+  "score_definition": "100 x mean over competitions of min(1, candidate_total_reward / top_other_miner_total_reward) (validator reward_weight summed over the window; bounded 0-100: 0 = earned nothing, 100 = matched or beat the field's best in every competition; per-competition beats_field flags when the cap binds)",
+  "mean_reward_vs_top": 0.0014879696482842178,
+  "mean_competition_percentile": 0.15163108044774332,
+  "per_competition": {
+    "crypto-24h": {
+      "rank": 197,
+      "field_size": 238,
+      "percentile": 0.17647058823529416,
+      "rank_over_rounds": {
+        "best_rank": 197,
+        "mean_rank": 230.3,
+        "field_size": 238
+      },
+      "rank_chart": "rank_evolution_TOTAL_crypto-24h.png",
+      "frames": {
+        "prompt_scores": "prompt_scores_crypto-24h.parquet",
+        "field_rewards": "field_rewards_crypto-24h.parquet",
+        "live_rewards": "live_rewards_crypto-24h.parquet"
+      },
+      "rewards": {
+        "reward_share": 1.1212357923363694e-05,
+        "reward_vs_top": 0.0008121507265225199,
+        "reward_rank": 252,
+        "beats_field": false
+      },
+      "assets_failed": [],
+      "per_asset": {
+        "BTC": {
+          "mean_crps": 4136.298371662594,
+          "num_prompts": 216,
+          "realized_coverage": 1.0,
+          "best_rank": 165,
+          "mean_rank": 237.7,
+          "field_size": 238
+        },
+        "ETH": {
+          "mean_crps": 5329.622717897768,
+          "num_prompts": 216,
+          "realized_coverage": 1.0,
+          "best_rank": 141,
+          "mean_rank": 234.2,
+          "field_size": 238
+        },
+        "SOL": {
+          "mean_crps": 6085.740204806853,
+          "num_prompts": 216,
+          "realized_coverage": 1.0,
+          "best_rank": 210,
+          "mean_rank": 243.0,
+          "field_size": 238
+        },
+        "XRP": {
+          "mean_crps": 6141.268960284909,
+          "num_prompts": 216,
+          "realized_coverage": 1.0,
+          "best_rank": 198,
+          "mean_rank": 242.3,
+          "field_size": 238
+        },
+        "HYPE": {
+          "mean_crps": 7393.311886815926,
+          "num_prompts": 216,
+          "realized_coverage": 1.0,
+          "best_rank": 193,
+          "mean_rank": 242.7,
+          "field_size": 238
+        }
+      }
+    },
+    "com-equ-24h": {
+      "rank": 207,
+      "field_size": 238,
+      "percentile": 0.134453781512605,
+      "rank_over_rounds": {
+        "best_rank": 207,
+        "mean_rank": 236.3,
+        "field_size": 238
+      },
+      "rank_chart": "rank_evolution_TOTAL_com-equ-24h.png",
+      "frames": {
+        "prompt_scores": "prompt_scores_com-equ-24h.parquet",
+        "field_rewards": "field_rewards_com-equ-24h.parquet",
+        "live_rewards": "live_rewards_com-equ-24h.parquet"
+      },
+      "rewards": {
+        "reward_share": 1.0626884830783817e-06,
+        "reward_vs_top": 3.6812055510975475e-05,
+        "reward_rank": 266,
+        "beats_field": false
+      },
+      "assets_failed": [],
+      "per_asset": {
+        "XAU": {
+          "mean_crps": 1849.8559604981995,
+          "num_prompts": 90,
+          "realized_coverage": 1.0,
+          "best_rank": 1,
+          "mean_rank": 215.8,
+          "field_size": 238
+        },
+        "NVDAX": {
+          "mean_crps": 6722.092429457817,
+          "num_prompts": 89,
+          "realized_coverage": 1.0,
+          "best_rank": 212,
+          "mean_rank": 247.1,
+          "field_size": 241
+        },
+        "GOOGLX": {
+          "mean_crps": 3019.7721202085945,
+          "num_prompts": 90,
+          "realized_coverage": 1.0,
+          "best_rank": 186,
+          "mean_rank": 242.7,
+          "field_size": 239
+        },
+        "TSLAX": {
+          "mean_crps": 3224.83401172631,
+          "num_prompts": 90,
+          "realized_coverage": 1.0,
+          "best_rank": 210,
+          "mean_rank": 242.4,
+          "field_size": 239
+        },
+        "AAPLX": {
+          "mean_crps": 1683.1623183416555,
+          "num_prompts": 90,
+          "realized_coverage": 1.0,
+          "best_rank": 236,
+          "mean_rank": 250.1,
+          "field_size": 238
+        },
+        "WTIOIL": {
+          "mean_crps": 3282.719391121361,
+          "num_prompts": 90,
+          "realized_coverage": 1.0,
+          "best_rank": 220,
+          "mean_rank": 246.1,
+          "field_size": 238
+        },
+        "SPCX": {
+          "mean_crps": 4524.545851493166,
+          "num_prompts": 90,
+          "realized_coverage": 1.0,
+          "best_rank": 183,
+          "mean_rank": 238.9,
+          "field_size": 238
+        },
+        "SP500": {
+          "mean_crps": 1366.6714575736894,
+          "num_prompts": 90,
+          "realized_coverage": 1.0,
+          "best_rank": 134,
+          "mean_rank": 238.0,
+          "field_size": 238
+        }
+      }
+    },
+    "crypto-1h": {
+      "rank": 221,
+      "field_size": 257,
+      "percentile": 0.14396887159533078,
+      "rank_over_rounds": {
+        "best_rank": 221,
+        "mean_rank": 240.1,
+        "field_size": 257
+      },
+      "rank_chart": "rank_evolution_TOTAL_crypto-1h.png",
+      "frames": {
+        "prompt_scores": "prompt_scores_crypto-1h.parquet",
+        "field_rewards": "field_rewards_crypto-1h.parquet",
+        "live_rewards": "live_rewards_crypto-1h.parquet"
+      },
+      "rewards": {
+        "reward_share": 3.582889176305633e-05,
+        "reward_vs_top": 0.0036149461628191583,
+        "reward_rank": 273,
+        "beats_field": false
+      },
+      "assets_failed": [],
+      "per_asset": {
+        "BTC": {
+          "mean_crps": 857.9990127243524,
+          "num_prompts": 1434,
+          "realized_coverage": 1.0,
+          "best_rank": 221,
+          "mean_rank": 249.3,
+          "field_size": 257
+        },
+        "ETH": {
+          "mean_crps": 1117.3730450255791,
+          "num_prompts": 1434,
+          "realized_coverage": 1.0,
+          "best_rank": 223,
+          "mean_rank": 247.9,
+          "field_size": 257
+        },
+        "SOL": {
+          "mean_crps": 1277.71721119581,
+          "num_prompts": 1434,
+          "realized_coverage": 1.0,
+          "best_rank": 220,
+          "mean_rank": 245.6,
+          "field_size": 257
+        },
+        "XRP": {
+          "mean_crps": 1295.2905007859256,
+          "num_prompts": 1434,
+          "realized_coverage": 1.0,
+          "best_rank": 217,
+          "mean_rank": 244.5,
+          "field_size": 257
+        },
+        "HYPE": {
+          "mean_crps": 1539.62116929395,
+          "num_prompts": 1434,
+          "realized_coverage": 1.0,
+          "best_rank": 215,
+          "mean_rank": 242.5,
+          "field_size": 257
+        }
+      }
+    }
+  },
+  "window": {
+    "start": "2026-11-08",
+    "end": "2026-11-18",
+    "note": "pseudo-out-of-sample: after the data cutoff, but agents had live field-API access during their runs"
+  },
+  "champion_sha": "933c67a05ca9be160d75199b8749cdc5848f933a",
+  "sandbox_image": {
+    "name": "synth-bench-sandbox:campaign-7",
+    "id": "sha256:ead71df4ebed31ccb17342e175d475831487d55b4575ee58a57f8d4ee71704d1",
+    "digest": "synth-bench-sandbox@sha256:ead71df4ebed31ccb17342e175d475831487d55b4575ee58a57f8d4ee71704d1"
+  },
+  "cadence_minutes": {
+    "86400": 60,
+    "3600": 10
+  },
+  "num_simulations": 1000,
+  "seed": 0,
+  "simulate_registration": "2026-11-08T00:00:00+00:00",
+  "live_prompts": true,
+  "registrations": {
+    "since": "2026-10-28T00:00:00+00:00",
+    "until": "2026-11-18T00:00:00+00:00",
+    "rows": [
+      {
+        "miner_uid": 192,
+        "hotkey": "5HMg2MCx3RReMuRJpem1QURKuMngCuLHzR1z3RbiT5oXmZne",
+        "created_at": "2026-10-28T04:14:00.980951+00:00"
+      },
+      {
+        "miner_uid": 64,
+        "hotkey": "5GBNTntCPoEt7ULtot9qJvrYLaiYQCg1AdbEx1XX3AX1E9Xj",
+        "created_at": "2026-10-28T07:41:01.226737+00:00"
+      },
+      {
+        "miner_uid": 69,
+        "hotkey": "5DUqMf9xRp18Jk4Y9YGrTwXaNKPNvML3q5XUwE7raGJ1JqwP",
+        "created_at": "2026-10-28T08:29:00.957843+00:00"
+      },
+      {
+        "miner_uid": 225,
+        "hotkey": "5GsqWmzcte7KiVyoGXnxNekD4YL3ottZS4EQYeMUcFMRPh9V",
+        "created_at": "2026-10-28T11:50:01.290690+00:00"
+      },
+      {
+        "miner_uid": 199,
+        "hotkey": "5Fv6CP7HcmqDBTZCvnc2RhiFaK2VzQ6krj4X88hVv6X4RyuZ",
+        "created_at": "2026-10-28T18:19:01.406501+00:00"
+      },
+      {
+        "miner_uid": 216,
+        "hotkey": "5DwBbrhL3iDEnkYj34jgvCftVdiVrsMw2Xx8M6nWjktSuQTa",
+        "created_at": "2026-10-28T22:03:01.582437+00:00"
+      },
+      {
+        "miner_uid": 151,
+        "hotkey": "5GbSsSyfCy2oAXpZmr4tCcHZVbQZhnNwbzTrA2iNUxUfnQ5Y",
+        "created_at": "2026-10-29T07:39:01.367677+00:00"
+      },
+      {
+        "miner_uid": 123,
+        "hotkey": "5FfAigtW4PdPb8KRFsiA5R6n5Y1b2FfsrPRDysLeyfdTPTLK",
+        "created_at": "2026-10-29T09:31:01.861284+00:00"
+      },
+      {
+        "miner_uid": 50,
+        "hotkey": "5DAgUTGuaJREmnyUS7hGtjTBnbCVnKNpBEDZaLikiatCp5T6",
+        "created_at": "2026-10-29T12:14:01.473219+00:00"
+      },
+      {
+        "miner_uid": 98,
+        "hotkey": "5E4zjbYEU3XbfZLwWDcvwVKtDUsxYjaPLsgDATf1YEN5yJNw",
+        "created_at": "2026-10-29T14:51:01.082581+00:00"
+      },
+      {
+        "miner_uid": 129,
+        "hotkey": "5HBeditzj7Jvbx8a13VoVk6v3HRmxs68h1mFhK7KtvQzgBXD",
+        "created_at": "2026-10-29T15:39:01.428496+00:00"
+      },
+      {
+        "miner_uid": 74,
+        "hotkey": "5C89wYMPDW1YCXPbhZEnn4bbwZfrf1AyjBboEcRjQqpkBu3C",
+        "created_at": "2026-10-29T16:09:01.167454+00:00"
+      },
+      {
+        "miner_uid": 189,
+        "hotkey": "5Gh5Cqvr83s3ktsXSBUXcHEm7BVNJE9cXyiEwnMUB1BjFiur",
+        "created_at": "2026-10-29T18:33:01.291097+00:00"
+      },
+      {
+        "miner_uid": 40,
+        "hotkey": "5FUffDfdiGP2725aYBN4pAYC1jE6oEmTYXMvJuBbZ7eR2g2n",
+        "created_at": "2026-10-30T00:11:01.038017+00:00"
+      },
+      {
+        "miner_uid": 190,
+        "hotkey": "5GssSkdvpkANXUthk2s37JR5ZBU7YJKvuf5SkuP5n3hGLC6s",
+        "created_at": "2026-10-30T17:31:01.508627+00:00"
+      },
+      {
+        "miner_uid": 222,
+        "hotkey": "5HU3fi8aaYPREUM2NdXRBUQPs6kVeiArq7bXCoxiu1aAxaFX",
+        "created_at": "2026-10-30T17:57:01.490142+00:00"
+      },
+      {
+        "miner_uid": 244,
+        "hotkey": "5H1o5ort3pAbZQbd3Ls7VmCmC1Z8PZFMpy75dNgTEEo1mxje",
+        "created_at": "2026-10-31T05:15:00.982166+00:00"
+      },
+      {
+        "miner_uid": 177,
+        "hotkey": "5CDs2SCyvzHtQM3ycCy2XMTFb9nygbukoNAibjCg3HBQcL5q",
+        "created_at": "2026-10-31T14:03:01.096063+00:00"
+      },
+      {
+        "miner_uid": 231,
+        "hotkey": "5FWPNzmXV5RAZjdD5qYSGXfJa5qzNwHeziq8T46iKSe1kfxh",
+        "created_at": "2026-10-31T14:35:01.536877+00:00"
+      },
+      {
+        "miner_uid": 219,
+        "hotkey": "5FEaxpwPP3k7TJ3ncJZ9y8cUbzwU2v6LpQRPSsTPFjF5xk8r",
+        "created_at": "2026-10-31T16:09:00.963150+00:00"
+      },
+      {
+        "miner_uid": 224,
+        "hotkey": "5Gmu6Frnb2TgazUcsQPRWKrgujMEekCSt2pvBrUjJyRjJ84v",
+        "created_at": "2026-10-31T17:19:00.809401+00:00"
+      },
+      {
+        "miner_uid": 103,
+        "hotkey": "5DJEnzeWmyiWiVpxDACxEPs67VxpTqUNEcaVdBybEDb5ECnA",
+        "created_at": "2026-10-31T19:25:00.824175+00:00"
+      },
+      {
+        "miner_uid": 176,
+        "hotkey": "5HBVXCfQMPtAdRZemvsaS4acVeZD89pKegP8CHLwWAHj6kWw",
+        "created_at": "2026-11-01T01:50:01.209427+00:00"
+      },
+      {
+        "miner_uid": 29,
+        "hotkey": "5Ccx9oMeRwErT9wTtPDbkTFWnCznmJjSKP5no27T78tiLHxV",
+        "created_at": "2026-11-01T04:09:00.793061+00:00"
+      },
+      {
+        "miner_uid": 36,
+        "hotkey": "5ECYENao713FgVNrb9LGcJtnC9ZW85raLqaXT2Qzwhv7aPHZ",
+        "created_at": "2026-11-01T05:57:01.041187+00:00"
+      },
+      {
+        "miner_uid": 49,
+        "hotkey": "5DZQfQwRxoaR8XMNy7LNHxLSoMmjF5z7q1fb71B2YNebRBU2",
+        "created_at": "2026-11-01T14:03:00.989980+00:00"
+      },
+      {
+        "miner_uid": 183,
+        "hotkey": "5EsrSs8ouCUL7JqfLeTziF1gCHkEqvS71NZKFZFCZwqBH8SJ",
+        "created_at": "2026-11-01T14:03:00.989980+00:00"
+      },
+      {
+        "miner_uid": 75,
+        "hotkey": "5D8GKVYzHa51mJYEYGgBq5UQokgBRBjtmQPCaQHNBnpCy5a7",
+        "created_at": "2026-11-02T05:57:00.983436+00:00"
+      },
+      {
+        "miner_uid": 207,
+        "hotkey": "5FpjGNwPiVUMSwq1h1Sp7cd1fPFTwQGJDdXhvXPBDbho4XnL",
+        "created_at": "2026-11-02T06:52:01.307114+00:00"
+      },
+      {
+        "miner_uid": 175,
+        "hotkey": "5FYjMoKpiBYZAKX47dW1hen8LEwaydu2WBxeSFg2cHL91ejh",
+        "created_at": "2026-11-02T07:39:01.210533+00:00"
+      },
+      {
+        "miner_uid": 34,
+        "hotkey": "5G8jpUF4XzzdxkhFHaJEXMxVPqNm8dNMQrxM25x8ZPsNAT8G",
+        "created_at": "2026-11-02T08:10:31.119535+00:00"
+      },
+      {
+        "miner_uid": 61,
+        "hotkey": "5GcAiTkrGLci2JZ9RXZLYJEZbFRno2SDdT5k78uaXYEayMRV",
+        "created_at": "2026-11-02T08:30:01.074960+00:00"
+      },
+      {
+        "miner_uid": 44,
+        "hotkey": "5GTDHU4Lgvozpz2MEeUaan9uBZbnbig6Ju18mVxLXirh1WTt",
+        "created_at": "2026-11-02T08:57:00.904900+00:00"
+      },
+      {
+        "miner_uid": 211,
+        "hotkey": "5DvoPd5fTefSFUvxuFSrBQjmC7nrB3dYGoLrv8eFBgv6bSgd",
+        "created_at": "2026-11-02T13:00:01.025015+00:00"
+      },
+      {
+        "miner_uid": 104,
+        "hotkey": "5Eh5tDVkyvHgEQS3kJwatxu8NwVnvBsRCoXwgbRcJE8KHxZB",
+        "created_at": "2026-11-02T22:43:25.182821+00:00"
+      },
+      {
+        "miner_uid": 27,
+        "hotkey": "5GsiBKcf62eHezmAaSAvKXPZk7JRsm1XUEPR8Jik8JSyET4E",
+        "created_at": "2026-11-03T09:18:00.891261+00:00"
+      },
+      {
+        "miner_uid": 19,
+        "hotkey": "5EJCoiFyLHeN5kYz28vZyDSmJTKTd9BJEXYF2mpH89fbFEtT",
+        "created_at": "2026-11-04T17:57:00.969473+00:00"
+      },
+      {
+        "miner_uid": 159,
+        "hotkey": "5EALAYYSD93Q9HYTLmrZakU7ySzdJSr4HnkJdyMRG5yShhqj",
+        "created_at": "2026-11-04T19:21:01.108527+00:00"
+      },
+      {
+        "miner_uid": 247,
+        "hotkey": "5DEtonR1ompuyx5CAdhqYQ8mHCNwdHg4h6W6rJ6b4TX7BbPn",
+        "created_at": "2026-11-04T22:45:00.878008+00:00"
+      },
+      {
+        "miner_uid": 51,
+        "hotkey": "5Gn2jaHg2HM3LXaNcjt95VFe9B6c9Vcv4mjADqjb5UF6XvJR",
+        "created_at": "2026-11-04T23:21:01.028293+00:00"
+      },
+      {
+        "miner_uid": 234,
+        "hotkey": "5CJhkavFMvekP4v5su6AxAnGkjiCacfnJf4ZwFohdxitTiEr",
+        "created_at": "2026-11-05T02:33:01.062383+00:00"
+      },
+      {
+        "miner_uid": 170,
+        "hotkey": "5HpLxoYVntWQgwLTnnCuH7Qn3rZT5WfbMg8Lf9saju3W1f4X",
+        "created_at": "2026-11-05T18:33:01.346642+00:00"
+      },
+      {
+        "miner_uid": 185,
+        "hotkey": "5HTPr455Wh8B61M2FeaXTBrc6fMx5qpdHxXv11nihJ7ASrkx",
+        "created_at": "2026-11-05T18:55:00.810688+00:00"
+      },
+      {
+        "miner_uid": 66,
+        "hotkey": "5FEtw7uCYHEbKaxxRB2U1ZhTv7Liy2WvoBQ6Uz8F2Y1rHsCT",
+        "created_at": "2026-11-06T03:21:00.983838+00:00"
+      },
+      {
+        "miner_uid": 251,
+        "hotkey": "5DJRyBYqz66MBqDegkxKM5vcwYaBpCsmfAjV67j6TGEvrZEc",
+        "created_at": "2026-11-06T12:11:00.965394+00:00"
+      },
+      {
+        "miner_uid": 3,
+        "hotkey": "5E7LwvGd52sF6fTXM2X7TuzGFGvyEEyiiT1abizT6LMhiEaR",
+        "created_at": "2026-11-06T13:13:02.032518+00:00"
+      },
+      {
+        "miner_uid": 230,
+        "hotkey": "5D8BW3QATxQXvmBAvMEPdPX9Ltdvt5fTJ5xUPwGyxewUEHKh",
+        "created_at": "2026-11-06T13:39:19.055298+00:00"
+      },
+      {
+        "miner_uid": 136,
+        "hotkey": "5EJMXg81CvQU4CKM1mxeqv7TtaGmz5txgJWnpx1DvNuSXeaw",
+        "created_at": "2026-11-06T14:15:01.294900+00:00"
+      },
+      {
+        "miner_uid": 76,
+        "hotkey": "5DWqK4XJRZAEoAHA6xbEToDuvgQ56Pn5kcnPz33czpqrR1CR",
+        "created_at": "2026-11-06T14:53:00.967286+00:00"
+      },
+      {
+        "miner_uid": 216,
+        "hotkey": "5CdAQqAWs1NZGRBpcYb9AfpDej8FHBqvptErJDWiXZk7hgk3",
+        "created_at": "2026-11-07T03:21:01.466830+00:00"
+      },
+      {
+        "miner_uid": 151,
+        "hotkey": "5Dw4BTVaig3Ty5HeCCfvbiRDU2s4wuJFSTCvp1j3tLqxnG3Q",
+        "created_at": "2026-11-08T11:53:01.549528+00:00"
+      },
+      {
+        "miner_uid": 167,
+        "hotkey": "5EUeDnGwJa1AuNLQTFbvCvw6ZC5DX1PeLAW9S9eaDtk5asK5",
+        "created_at": "2026-11-08T12:15:01.019725+00:00"
+      },
+      {
+        "miner_uid": 189,
+        "hotkey": "5G9qoWAbX2Jmy6RNUcVXxWcVg7HSDK7djwhuSe48KPYqGtM6",
+        "created_at": "2026-11-08T15:05:01.634368+00:00"
+      },
+      {
+        "miner_uid": 40,
+        "hotkey": "5FUZhmJJjuSFeSpQpneKyGf6ZztVLnvUKKddQbZtAU5xFMmB",
+        "created_at": "2026-11-08T15:25:00.868741+00:00"
+      },
+      {
+        "miner_uid": 222,
+        "hotkey": "5DCQDgsVznDqcKoRDvCzgXyxsMyj5jqXkte9wdAVxQDxxu4c",
+        "created_at": "2026-11-09T04:13:01.171477+00:00"
+      },
+      {
+        "miner_uid": 244,
+        "hotkey": "5Ck9w36yvqKw3RkZxiJAdAQ2dtGHUoJpTwvw8uYws9TxgyDg",
+        "created_at": "2026-11-09T15:02:02.301204+00:00"
+      },
+      {
+        "miner_uid": 253,
+        "hotkey": "5GHEeB1H1CwkzzzNXhDZuZqHzYi7KTkFoccLwSUxRYiaERcW",
+        "created_at": "2026-11-11T15:46:01.177677+00:00"
+      },
+      {
+        "miner_uid": 233,
+        "hotkey": "5CceLnH8KdWNUc2hYz4MswWKDbAM1VBp6JdkovGBxwZBn6yw",
+        "created_at": "2026-11-11T18:03:00.874169+00:00"
+      },
+      {
+        "miner_uid": 81,
+        "hotkey": "5F1xUaixHnpfyqUj77YHEDPNssYkyZwd2T7wdGCVtJ8U7a9o",
+        "created_at": "2026-11-12T06:26:00.985467+00:00"
+      },
+      {
+        "miner_uid": 103,
+        "hotkey": "5FQtFwpruSR6JGyTAF6Pjo4dAYE59h7afsxjKjcy3o17Wqz6",
+        "created_at": "2026-11-12T07:14:00.750491+00:00"
+      },
+      {
+        "miner_uid": 163,
+        "hotkey": "5HTC5XrFLTkouw1eVtVwuTutP2NZ3engMzYUSpDtVvt6AAXn",
+        "created_at": "2026-11-12T07:30:00.711623+00:00"
+      },
+      {
+        "miner_uid": 100,
+        "hotkey": "5Ccq57P5jtBKzgKDRPkxMViJrJSDyCWDcqkkpbxsKDMJbJcP",
+        "created_at": "2026-11-12T08:09:01.481398+00:00"
+      },
+      {
+        "miner_uid": 105,
+        "hotkey": "5GdcQyd7bLSLnfSakh6R8wJs2yE2pVvdct3jNeW1hbuRjFME",
+        "created_at": "2026-11-12T08:45:01.165309+00:00"
+      },
+      {
+        "miner_uid": 238,
+        "hotkey": "5DJjb1BhR5qpDxVpLh5tPYmZq8PPfJSGc7gc25JNRjeyMG2Q",
+        "created_at": "2026-11-12T09:54:01.024053+00:00"
+      },
+      {
+        "miner_uid": 236,
+        "hotkey": "5ECnucM2KqjPp3iJAEfw9dZ9RreEAzNFcGo2kgbq5WoknHZv",
+        "created_at": "2026-11-12T10:13:01.251501+00:00"
+      },
+      {
+        "miner_uid": 33,
+        "hotkey": "5F7aTMVmCYXZrcbQ6cz4CaXYhYNpmL7eMfxEFmTfz2AaLafM",
+        "created_at": "2026-11-12T10:38:24.036351+00:00"
+      },
+      {
+        "miner_uid": 35,
+        "hotkey": "5CwjW1sDGcHnd2W44LAD1oE55W6jCPDZYAZY57w1ogPd2Tft",
+        "created_at": "2026-11-12T11:09:01.374745+00:00"
+      },
+      {
+        "miner_uid": 80,
+        "hotkey": "5CV1riQKAYay25nnRufCwECMoYzqVLfZNp2NvoFBn8i6dg7v",
+        "created_at": "2026-11-12T11:28:00.913652+00:00"
+      },
+      {
+        "miner_uid": 124,
+        "hotkey": "5HnQw9toJWbMz4Dw89vehuZemq8DWZpy6vfkGSo6zn7vMB83",
+        "created_at": "2026-11-12T12:02:01.165899+00:00"
+      },
+      {
+        "miner_uid": 43,
+        "hotkey": "5CrEB6SqfiQa4GQxBXrtjurt2fTRbCresB5JLUDzmPGFcQ73",
+        "created_at": "2026-11-12T12:18:01.256116+00:00"
+      },
+      {
+        "miner_uid": 149,
+        "hotkey": "5EZ2kGvkEWRCgNya1zyntsXh9zvuEc1Charc2yDoVToDoSub",
+        "created_at": "2026-11-12T12:50:01.088494+00:00"
+      },
+      {
+        "miner_uid": 7,
+        "hotkey": "5ES6qybZBXWLzuL1tNy5zp2Y9RUQMYdFGrAXssV1UHDdwCJK",
+        "created_at": "2026-11-12T13:07:00.730455+00:00"
+      },
+      {
+        "miner_uid": 182,
+        "hotkey": "5FKzzukBsMaDqzJXhqHA3iiTEkQDBeyXpaPWK2gqr1Qysx3c",
+        "created_at": "2026-11-12T13:33:01.262890+00:00"
+      },
+      {
+        "miner_uid": 37,
+        "hotkey": "5Ejo6MoHYiPpAUtyKSk79E5Gkg5CK2XGVvM1MXLEzh3pmt8b",
+        "created_at": "2026-11-12T13:57:01.323217+00:00"
+      },
+      {
+        "miner_uid": 25,
+        "hotkey": "5Cw9pyXGLD9arx6g182w3rGAANdNubFYg5u4j2L6XRinHfck",
+        "created_at": "2026-11-12T18:21:00.834616+00:00"
+      },
+      {
+        "miner_uid": 193,
+        "hotkey": "5EHv2CQmqvLGTtv7YbPrxVyFYfbXFP6v3ixqbJp8ait7Hafy",
+        "created_at": "2026-11-13T14:42:01.104750+00:00"
+      },
+      {
+        "miner_uid": 88,
+        "hotkey": "5CDSB4UFuD59dsK3gNMWP3aqUZwHcF2MCVCV7AaoPCFvZvvr",
+        "created_at": "2026-11-13T15:21:01.441884+00:00"
+      },
+      {
+        "miner_uid": 54,
+        "hotkey": "5FXCquDriz1scJKX2CuGtnk3HPSDrRbjgi2MAupCb85UhV6W",
+        "created_at": "2026-11-13T15:57:00.894154+00:00"
+      },
+      {
+        "miner_uid": 10,
+        "hotkey": "5D7vfas6pZRbKyv2hEaZEhCs6mBdq72Ntnp1sqgpPmmpDSmp",
+        "created_at": "2026-11-13T16:18:01.091222+00:00"
+      },
+      {
+        "miner_uid": 254,
+        "hotkey": "5F1DfZcVedbPjLf3n2sh1UFZcQ2MGtu9TbuSQHW5XfBmV2gS",
+        "created_at": "2026-11-13T16:53:01.200063+00:00"
+      },
+      {
+        "miner_uid": 250,
+        "hotkey": "5D4eCETTQPnYTHMbRtum5DWcBf4nm6WYn32GwHzjFykRifuM",
+        "created_at": "2026-11-13T18:12:01.063981+00:00"
+      },
+      {
+        "miner_uid": 126,
+        "hotkey": "5FmyaZiZwRVWZSMC75v1xKdmNseS76gYwYohYokiq5suRBD9",
+        "created_at": "2026-11-14T11:10:01.774467+00:00"
+      },
+      {
+        "miner_uid": 11,
+        "hotkey": "5G9b3bYcDEVVrsyvTwL3xVFzjvWq1P5QB7ivwfmSsV6JnbS4",
+        "created_at": "2026-11-14T12:45:46.833369+00:00"
+      },
+      {
+        "miner_uid": 185,
+        "hotkey": "5GCbSqrLGAFS71x2thtizCTMcJn6DTxm8sGfpA9K5Mdq5qqc",
+        "created_at": "2026-11-15T01:16:01.127576+00:00"
+      },
+      {
+        "miner_uid": 170,
+        "hotkey": "5EcPDaPg95xNSVWC4mxP4cv6CGZMgrXEiQroZXD8DK8VTJDd",
+        "created_at": "2026-11-15T01:51:01.597953+00:00"
+      },
+      {
+        "miner_uid": 2,
+        "hotkey": "5CthGUg4iGqg17EMKqeAGZj3a5Mesc7vv7CX9viNULqsa5NE",
+        "created_at": "2026-11-15T02:42:00.888844+00:00"
+      },
+      {
+        "miner_uid": 96,
+        "hotkey": "5EhDkcFfPCvQder2Wx8bdAmKbnaPkNfT8ZyK6svwPPeGVVyp",
+        "created_at": "2026-11-15T07:30:00.871600+00:00"
+      },
+      {
+        "miner_uid": 122,
+        "hotkey": "5GpgxYx3ideqcrHvcFn2N3Grx2h6tTGtiuwggeE6EyuLReW8",
+        "created_at": "2026-11-15T23:45:01.389617+00:00"
+      },
+      {
+        "miner_uid": 139,
+        "hotkey": "5Gb1UpzRz8y1SfM5pQJiUCo38vYwwKqqZWUaYqS6eDJQJrNL",
+        "created_at": "2026-11-16T15:16:00.992397+00:00"
+      },
+      {
+        "miner_uid": 217,
+        "hotkey": "5GKhXxKVxdBnNTwrxfkKU9RmrteCTTzoaCFaC2Y6cnRcw447",
+        "created_at": "2026-11-16T17:38:01.061247+00:00"
+      },
+      {
+        "miner_uid": 243,
+        "hotkey": "5Hb5DrXxVSs1C3t2BrtEEE1UUW5dupHkDfkwhPHyyuXZsdKq",
+        "created_at": "2026-11-17T02:58:01.227100+00:00"
+      },
+      {
+        "miner_uid": 97,
+        "hotkey": "5CtWFsRh5JZeJSgNBoNUuw7nQV19AqWy1v8pYzu3Sfz56tkB",
+        "created_at": "2026-11-17T04:50:01.634112+00:00"
+      },
+      {
+        "miner_uid": 89,
+        "hotkey": "5CnoFXEVffd3LUTixvBpFBqwLogeBbVrysyCMWyoz4oAMyFt",
+        "created_at": "2026-11-17T05:23:00.869824+00:00"
+      },
+      {
+        "miner_uid": 85,
+        "hotkey": "5CB1k5wE2eZ3BgY4vkxgLzGwe1ejMS8vEbRs9MuWLbBfj22z",
+        "created_at": "2026-11-17T06:57:01.229767+00:00"
+      },
+      {
+        "miner_uid": 198,
+        "hotkey": "5EALTRhHSeqoFfF6s5c1dKfL1GDPoHcxfZJ4S3mcMo4vyvN8",
+        "created_at": "2026-11-17T07:30:01.016696+00:00"
+      },
+      {
+        "miner_uid": 194,
+        "hotkey": "5DkcYY8qX4Lj8yA1aHDQWQsm3SHZGia5v5qmzMit7Jy57tbd",
+        "created_at": "2026-11-17T08:02:01.447028+00:00"
+      },
+      {
+        "miner_uid": 242,
+        "hotkey": "5GEw4tna2r5kKQF7DjTpwXSpshYu64rQNxiXwX5M8zuuhRtu",
+        "created_at": "2026-11-17T16:34:01.542288+00:00"
+      },
+      {
+        "miner_uid": 112,
+        "hotkey": "5FnT2QxsvZNEc76YaVNrzBixPqmQF1wVHpfnCJfxBWcch6HH",
+        "created_at": "2026-11-17T17:07:00.901083+00:00"
+      },
+      {
+        "miner_uid": 114,
+        "hotkey": "5Det8DDPju7sYJ8HcHMb2qbXfsT8HKcwoUGBDVAmf3Ns1cem",
+        "created_at": "2026-11-17T17:38:01.241522+00:00"
+      },
+      {
+        "miner_uid": 26,
+        "hotkey": "5FNohn4E8egnHTeUor4yLimHtK8jjRWjzJtjUxLGgJpZQxFH",
+        "created_at": "2026-11-17T18:53:11.357722+00:00"
+      },
+      {
+        "miner_uid": 180,
+        "hotkey": "5EZ8pNU5PMnrooGrZfyH49RsjevwshopW9mE7bBV6LVzzF35",
+        "created_at": "2026-11-17T19:23:25.285756+00:00"
+      },
+      {
+        "miner_uid": 111,
+        "hotkey": "5FnCBMv9XRTXqNv1FQ3HgjZgpaAeWp6ULsT7kc3cfHFMCpX1",
+        "created_at": "2026-11-17T19:46:01.249298+00:00"
+      },
+      {
+        "miner_uid": 58,
+        "hotkey": "5FZ2FfZGbQv7Z2ydma4wawfGJ4TpynY1crCXcEJguLNrjAf7",
+        "created_at": "2026-11-17T20:09:01.221984+00:00"
+      },
+      {
+        "miner_uid": 24,
+        "hotkey": "5GTGhjPUMGkniBN3bPViPW8icT9WxzLWMjgiKFWwFXDnwCUW",
+        "created_at": "2026-11-17T20:34:01.103866+00:00"
+      },
+      {
+        "miner_uid": 15,
+        "hotkey": "5HTggPfzPBmmUtXJbHb3iUM6hmEWPCxjKWBKpx1Y7k8szZ56",
+        "created_at": "2026-11-17T20:53:01.001978+00:00"
+      },
+      {
+        "miner_uid": 164,
+        "hotkey": "5Cft6ZvMW6L8cengXtA7nvjqjgoKNnnnGYXtSanmv64zBAUQ",
+        "created_at": "2026-11-17T21:21:01.425903+00:00"
+      },
+      {
+        "miner_uid": 153,
+        "hotkey": "5GeNAHmrDfPZ4fhzs1P5YQe2TVMDuLhRZksg1N9mTndNreH9",
+        "created_at": "2026-11-17T21:41:01.202932+00:00"
+      },
+      {
+        "miner_uid": 20,
+        "hotkey": "5GRM7bTgpTU8ZVmaNxEJdofFEEuUwSsFmjCgYtV3Vq9dBaid",
+        "created_at": "2026-11-17T21:54:01.207213+00:00"
+      },
+      {
+        "miner_uid": 158,
+        "hotkey": "5D1pJsgmiqpjtAz7LYGc2P55mBu7WP7fUiS6VbJV9T1pChMX",
+        "created_at": "2026-11-17T22:33:01.142969+00:00"
+      }
+    ]
+  },
+  "engine_rev": "11fded2bdbed39b16f91af53d1ddb44114c61792",
+  "context_prices": "ohlcv",
+  "context_days": 14,
+  "context_head_nan_minutes": {},
+  "calendar": {
+    "sha256": "5f604b2c71189b59098edeb41045158fd574e5521c7530d192b5a3bd56951cb1",
+    "events": 226
+  }
+}
