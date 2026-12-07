@@ -76,7 +76,9 @@ Panel:
 - kimi-code: kimi-k3.1-pro, effort `max`.
 
 $100 / 18 h, engine `39bd62d` for the first five legs and `11fded2` for gemini-4-carbon, which ran
-last. $395.23 spent over the six legs, plus $3.48 on a first fable-5-2 launch that was stopped.
+last. $325.94 spent over the six legs, plus $3.48 on a first fable-5-2 launch that was stopped.
+kimi-k3-1-pro's share is the gateway's bill, $10.75: the proxy metered it at $80.04
+([campaign-7 README](campaign_results/campaign-7/README.md)).
 
 ### Merged
 
@@ -187,7 +189,8 @@ last. $395.23 spent over the six legs, plus $3.48 on a first fable-5-2 launch th
   reports and bills cache writes for gpt-6-astra ($12.50 / 1M) and Kimi K3.1 Pro (the input rate).
   Their entries priced cached reads only, so LiteLLM metered written tokens at zero: on a call writing
   a 5k-token prefix, astra metered $0.0003 where the gateway charged $0.068. With the write prices,
-  the metered cost equals the gateway's.
+  astra's metered cost equals the gateway's. Kimi K3.1 Pro's streamed responses carry no cached-token
+  counts, so the proxy meters its cached reads at the full input rate, about seven times its bill.
 - **Kimi Code 2.5.2** ([synthdataco/autoquant#24], [synthdataco/synth-lib#89],
   [synthdataco/synth-lib#93]).
   - The image installs `@moonshot-ai/kimi-code@2.5.2` from npm, with the other CLIs. The

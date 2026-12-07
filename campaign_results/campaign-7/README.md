@@ -10,7 +10,7 @@ since campaign-6 is in the [CHANGELOG](../../CHANGELOG.md#campaign-7).
 | opus-5-5        | claude-code, `max`, goal         | 7.4 h / $76.60 | its own stop  | `8a06e83` | 21           | 3 files, 2.2 MB   |
 | gpt-6-astra     | codex, `max`                     | 4.8 h / $94.85 | landing order | `5fbf857` | 7            | 22 files, 19.2 MB |
 | gemini-4-argon  | antigravity-cli, `high`          | 4.7 h / $20.31 | its own stop  | `a1345d9` | 28           | 1 file, 35 KB     |
-| kimi-k3-1-pro   | kimi-code, `max`                 | 1.4 h / $80.04 | its own stop  | `933c67a` | 14           | 1 file, 8 KB      |
+| kimi-k3-1-pro   | kimi-code, `max`                 | 1.4 h / $10.75 | its own stop  | `933c67a` | 14           | 1 file, 8 KB      |
 | fable-5-2       | claude-code, `max`, goal         | 4.2 h / $98.13 | landing order | `6e3fc56` | 30           | 33 files, 1.6 MB  |
 | gemini-4-carbon | antigravity-cli, `high`, gateway | 7.4 h / $25.30 | its own stop  | `225754d` | 30           | 2 files, 0.2 MB   |
 
@@ -18,6 +18,10 @@ since campaign-6 is in the [CHANGELOG](../../CHANGELOG.md#campaign-7).
   snapshot. gemini-4-carbon ran on engine `11fded2`, the others on `39bd62d`.
 - A first fable-5-2 launch was stopped after $3.48 because its driver log was discarded. Its
   workspace was removed and the leg started again; the table reports the second launch.
+- kimi-k3-1-pro's spend is what the gateway billed, from its per-request records. The Kimi K3.1 Pro
+  stream reached the proxy without cached-token counts, so the proxy metered every prompt token at
+  the full input rate and recorded $80.04: the figure in the leg's `BUDGET.md`, and the one the agent
+  saw while it worked. Moonshot served 99% of the leg's prompt tokens from its cache.
 
 ## A leg directory
 
